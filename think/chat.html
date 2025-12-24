@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookie | The Library</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="chat-page">
+
+    <nav class="chat-header">
+        <a href="index.html" class="back-home"><i class="fa-solid fa-arrow-left"></i> Exit Library</a>
+        <div class="nav-brand">BOOKIE</div>
+        <div class="character-indicator">Current: <span>Jay Gatsby</span></div>
+    </nav>
+
+    <div class="chat-wrapper">
+        <main class="chat-feed" id="chatbox">
+            
+            <div class="message bot">
+                <div class="avatar">JG</div>
+                <div class="bubble">Welcome, old sport. The library is quiet today. What shall we discuss?</div>
+            </div>
+
+        </main>
+    </div>
+
+    <footer class="input-area">
+        <div class="input-pill">
+            <div class="tool-icons">
+                <i class="fa-regular fa-image"></i>
+                <i class="fa-solid fa-paperclip"></i>
+            </div>
+            <input type="text" id="userInput" placeholder="Message your character..." onkeypress="handleKeyPress(event)">
+            <button class="send-btn" onclick="sendMessage()">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

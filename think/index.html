@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookie | Step Into the Story</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+
+    <style>
+        /* LUXURIOUS CORE STYLES */
+        :root {
+            --gold: #d4af37;
+            --navy: #0a0e14;
+            --off-white: #f0f0f0;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--navy);
+            color: var(--off-white);
+            scroll-behavior: smooth;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            /* Colorful study/book background */
+            background: linear-gradient(rgba(10, 14, 20, 0.6), rgba(10, 14, 20, 0.9)), 
+                        url('https://images.unsplash.com/photo-1507842217343-583bb7270b66?q=80&w=2000');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .logo-container {
+            margin-bottom: 20px;
+        }
+
+        .logo-main {
+            font-family: 'Playfair Display', serif;
+            font-size: 10rem; /* Big Letters */
+            font-weight: 900;
+            margin: 0;
+            letter-spacing: 25px;
+            color: var(--gold);
+            text-shadow: 0 0 50px rgba(212, 175, 55, 0.5);
+            line-height: 1;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-top: 10px;
+            opacity: 0.8;
+        }
+
+        /* HIGHLIGHTED ENTER OPTION */
+        .enter-container {
+            margin-top: 50px;
+        }
+
+        .enter-btn {
+            display: inline-block;
+            padding: 20px 60px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            text-decoration: none;
+            color: var(--gold);
+            border: 2px solid var(--gold);
+            border-radius: 50px;
+            transition: all 0.4s ease;
+            letter-spacing: 3px;
+            background: transparent;
+        }
+
+        .enter-btn:hover {
+            background: var(--gold);
+            color: var(--navy);
+            box-shadow: 0 0 30px rgba(212, 175, 55, 0.6);
+            transform: scale(1.05);
+        }
+
+        /* INFO SECTION (ARRANGED COLUMNS) */
+        .info-section {
+            padding: 100px 10%;
+            background: #0d1117;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            color: var(--gold);
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr); /* 3 Equal Columns */
+            gap: 40px;
+        }
+
+        .info-card {
+            background: var(--glass);
+            padding: 40px;
+            border-radius: 20px;
+            border: 1px solid rgba(212, 175, 55, 0.1);
+            text-align: left;
+            transition: transform 0.3s ease;
+        }
+
+        .info-card:hover {
+            transform: translateY(-10px);
+            border-color: var(--gold);
+            background: rgba(255, 255, 255, 0.08);
+        }
+
+        .info-card h3 {
+            color: var(--gold);
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .info-card p {
+            line-height: 1.7;
+            font-size: 0.95rem;
+            color: #ccc;
+        }
+
+        .info-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        /* Mobile Responsive */
+        @media (max-width: 900px) {
+            .info-grid { grid-template-columns: 1fr; }
+            .logo-main { font-size: 5rem; letter-spacing: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="hero">
+        <div class="logo-container">
+            <h1 class="logo-main">BOOKIE</h1>
+            <p class="tagline">Where characters come to life</p>
+        </div>
+
+        <div class="enter-container">
+            <a href="chat.html" class="enter-btn">ENTER THE ARCHIVES</a>
+        </div>
+    </header>
+
+    <section class="info-section">
+        <div class="section-header">
+            <h2>About the Website</h2>
+        </div>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <span class="icon">📜</span>
+                <h3>How It Works</h3>
+                <p>Bookie uses sophisticated neural networks trained on millions of pages of literature. Simply select a character and start typing. The AI instantly assumes their voice, era-specific knowledge, and personality quirks.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="icon">💡</span>
+                <h3>How It's Helpful</h3>
+                <p>Perfect for students analyzing complex motives or writers testing character interactions. It bridges the gap between passive reading and active engagement, making learning deeply personal and interactive.</p>
+            </div>
+
+            <div class="info-card">
+                <span class="icon">✨</span>
+                <h3>Amazing Chitchat</h3>
+                <p>Our interface is built for fluid storytelling. Engage in witty banter, philosophical debates, or secret-sharing with history's greatest protagonists in a luxurious, distraction-free environment.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
